@@ -57,8 +57,8 @@ Es una demostración: no hay servidor, el turno se guarda solo en ese navegador 
 
 ## Resultado
 
-En línea en Cloudflare Workers, con un despliegue en cada cambio y la CI con tests y auditoría de dependencias.
+En línea en Cloudflare Workers, con un despliegue en cada cambio y la CI con tests, Lighthouse y auditoría de dependencias.
 
 Lighthouse móvil sobre la URL publicada: 97–99 de rendimiento y 100 en accesibilidad, buenas prácticas y SEO.
 
-119 tests unitarios y 80 de extremo a extremo en móvil y escritorio, con axe en cada paso de la reserva.
+119 tests unitarios y 90 de extremo a extremo en móvil y escritorio, con axe en cada paso de la reserva.

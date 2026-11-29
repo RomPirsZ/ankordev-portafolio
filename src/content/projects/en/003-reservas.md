@@ -57,8 +57,8 @@ It is a demo: there is no server, the booking is stored only in that browser, an
 
 ## Result
 
-Live on Cloudflare Workers, deployed on every change, with CI running tests and a dependency audit.
+Live on Cloudflare Workers, deployed on every change, with CI running tests, Lighthouse and a dependency audit.
 
 Mobile Lighthouse on the published URL: 97–99 for performance and 100 for accessibility, best practices and SEO.
 
-119 unit tests and 80 end-to-end tests on mobile and desktop, with axe at every booking step.
+119 unit tests and 90 end-to-end tests on mobile and desktop, with axe at every booking step.
