@@ -2,7 +2,7 @@
 
 > Qué se construye y por qué. Los detalles técnicos están en `plan.md`.
 > Marca: **[A]nkordev**, con corchetes (decidida 2026-11-01).
-> Estado: aprobada · Fecha de lanzamiento: **2026-11-11**
+> Estado: publicada · Lanzada el **2026-11-29** en workers.dev (dominio propio pendiente, T34b)
 
 ---
 

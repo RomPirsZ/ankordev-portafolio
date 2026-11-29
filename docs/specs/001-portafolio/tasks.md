@@ -6,6 +6,7 @@
 > **Cambio 2026-11-06:** el hosting pasa a Cloudflare Workers Free (T09c), que admite uso comercial, y se descarta Vercel Pro. Lo que esperaba a Pro queda libre cuando producción esté en Cloudflare **y** el proyecto de Vercel desconectado: mientras siga conectado, cada push a `main` también despliega en Vercel Hobby.
 > **Replanificado 2026-11-13:** sin fecha fija de lanzamiento; se prioriza hacer cada parte bien. Orden: primero lo que queda del propio portafolio (Fase 6: T31 → T33 → T34), después los proyectos (Fase 5: T28 → T29 → T30, cada uno sin prisa) y al final T35.
 > **Fecha de lanzamiento 2026-11-14:** sábado 21 de noviembre de 2026, en el dominio propio `ankordev-portafolio.dev` (lo compra el dueño). Fase 5 desde hoy y a principios de semana; después, el dominio (T34b), el pulido y T35 el día 21. Si no da tiempo, se aplica la regla de arriba: se recorta el proyecto 003 (T29).
+> **Lanzamiento 2026-11-29:** publicado y revisado en `ankordev-portafolio.ankordev.workers.dev` (T35); T34b (dominio propio) sigue aplazada sin fecha.
 
 ## Fase 1 — Base (objetivo: 2 nov)
 
@@ -93,4 +94,4 @@ Auditoría `quick` de solo código fuente sobre el diff de T26b–T26f (`02603a4
 ## Fase 7 — Lanzamiento (en `workers.dev`)
 
 - [ ] T34b *(aplazada sin fecha el 2026-11-23 por decisión del usuario: se lanza en `ankordev-portafolio.ankordev.workers.dev` y se migra al dominio cuando avise)* Dominio propio `ankordev-portafolio.dev`: dominio personalizado del Worker; `SITE_URL` (plan §10); hostname en Turnstile; `Canonical` de `security.txt` y `SECURITY.md`; `from` de Resend con el dominio verificado; token de Workers Builds limitado a la zona y regla de rate limiting en `/api/contact` (riesgos 1 y 2 del plan §1); decidir qué pasa con `workers.dev`. Tests y plan al día
-- [ ] T35 Revisión final, publicar y anunciar
+- [x] T35 Revisión final, publicar y anunciar — *hecha 2026-11-29: `astro check` (0 errores), `npm run audit` limpio, tests unitarios/integración y 248 e2e en verde, `npm run build` OK; `npm run lighthouse` local (medianas 96–97/100/100/100) y Lighthouse móvil en producción 100/100/100/100 (LCP 1,4 s, CLS 0). Cabeceras de producción idénticas a `_headers` y `server-headers.ts` (incluido `/_image`); ES/EN, los 3 casos publicados, los 3 repos en GitHub, `sitemap`, `robots`, `security.txt` y 404 comprobados; `004-iglesia` (`draft: true`) devuelve 404 y no sale en el sitemap. Nota: las URLs `workers.dev` de las 3 demos no se pudieron comprobar desde esta máquina porque el DNS local las bloquea (resuelven a `0.0.0.0`/`::`). Textos del anuncio preparados para publicar*
